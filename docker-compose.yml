@@ -1,0 +1,40 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: vault
+      POSTGRES_PASSWORD: vault_dev_pw
+      POSTGRES_DB: vault
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U vault -d vault"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  api:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg://vault:vault_dev_pw@db:5432/vault
+      VAULT_MASTER_KEY: ${VAULT_MASTER_KEY:?请先 export VAULT_MASTER_KEY=base64(32字节)}
+      VAULT_KEYRING_PATH: /data/keyring.json
+      VAULT_RETENTION_DAYS: ${VAULT_RETENTION_DAYS:-180}
+      VAULT_DEMO_SEED: ${VAULT_DEMO_SEED:-1}
+    ports:
+      - "1804:1804"
+    volumes:
+      - vaultdata:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:1804/healthz',timeout=2)"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 10s
+
+volumes:
+  pgdata:
+  vaultdata:

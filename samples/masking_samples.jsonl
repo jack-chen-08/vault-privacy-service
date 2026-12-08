@@ -1,0 +1,240 @@
+{"id": "pos-phone-00", "text": "【1000】联系电话 19208551973", "entities": [{"type": "phone", "start": 11, "end": 22, "value": "19208551973"}]}
+{"id": "pos-phone-01", "text": "【1001】手机 19889949796，请尽快回电", "entities": [{"type": "phone", "start": 9, "end": 20, "value": "19889949796"}]}
+{"id": "pos-phone-02", "text": "【1002】客户电话：18108372511", "entities": [{"type": "phone", "start": 11, "end": 22, "value": "18108372511"}]}
+{"id": "pos-phone-03", "text": "【1003】骑手 17592020253 已接单", "entities": [{"type": "phone", "start": 9, "end": 20, "value": "17592020253"}]}
+{"id": "pos-phone-04", "text": "【1004】收货人手机号 15312064304", "entities": [{"type": "phone", "start": 13, "end": 24, "value": "15312064304"}]}
+{"id": "pos-phone-05", "text": "【1005】联系电话 18654726409", "entities": [{"type": "phone", "start": 11, "end": 22, "value": "18654726409"}]}
+{"id": "pos-phone-06", "text": "【1006】手机 13543126426，请尽快回电", "entities": [{"type": "phone", "start": 9, "end": 20, "value": "13543126426"}]}
+{"id": "pos-phone-07", "text": "【1007】客户电话：19329755267", "entities": [{"type": "phone", "start": 11, "end": 22, "value": "19329755267"}]}
+{"id": "pos-phone-08", "text": "【1008】骑手 19877994089 已接单", "entities": [{"type": "phone", "start": 9, "end": 20, "value": "19877994089"}]}
+{"id": "pos-phone-09", "text": "【1009】收货人手机号 15223101650", "entities": [{"type": "phone", "start": 13, "end": 24, "value": "15223101650"}]}
+{"id": "pos-phone-10", "text": "【1010】联系电话 17503184516", "entities": [{"type": "phone", "start": 11, "end": 22, "value": "17503184516"}]}
+{"id": "pos-phone-11", "text": "【1011】手机 15122568072，请尽快回电", "entities": [{"type": "phone", "start": 9, "end": 20, "value": "15122568072"}]}
+{"id": "pos-phone-12", "text": "【1012】客户电话：15591824079", "entities": [{"type": "phone", "start": 11, "end": 22, "value": "15591824079"}]}
+{"id": "pos-phone-13", "text": "【1013】骑手 17438271392 已接单", "entities": [{"type": "phone", "start": 9, "end": 20, "value": "17438271392"}]}
+{"id": "pos-phone-14", "text": "【1014】收货人手机号 13884103055", "entities": [{"type": "phone", "start": 13, "end": 24, "value": "13884103055"}]}
+{"id": "pos-phone-15", "text": "【1015】联系电话 13325790249", "entities": [{"type": "phone", "start": 11, "end": 22, "value": "13325790249"}]}
+{"id": "pos-phone-16", "text": "【1016】手机 18586325777，请尽快回电", "entities": [{"type": "phone", "start": 9, "end": 20, "value": "18586325777"}]}
+{"id": "pos-phone-17", "text": "【1017】客户电话：19800327395", "entities": [{"type": "phone", "start": 11, "end": 22, "value": "19800327395"}]}
+{"id": "pos-phone-18", "text": "【1018】骑手 15480874673 已接单", "entities": [{"type": "phone", "start": 9, "end": 20, "value": "15480874673"}]}
+{"id": "pos-phone-19", "text": "【1019】收货人手机号 17673242121", "entities": [{"type": "phone", "start": 13, "end": 24, "value": "17673242121"}]}
+{"id": "pos-id_card-00", "text": "【1020】身份证号 440401200306052855", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "440401200306052855"}]}
+{"id": "pos-id_card-01", "text": "【1021】证件号码：44080119900317267X", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "44080119900317267X"}]}
+{"id": "pos-id_card-02", "text": "【1022】实名信息 440801197207121373", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "440801197207121373"}]}
+{"id": "pos-id_card-03", "text": "【1023】注册证件 440401199312225139", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "440401199312225139"}]}
+{"id": "pos-id_card-04", "text": "【1024】身份证号 440801196609068427", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "440801196609068427"}]}
+{"id": "pos-id_card-05", "text": "【1025】证件号码：440301196902112039", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "440301196902112039"}]}
+{"id": "pos-id_card-06", "text": "【1026】实名信息 440801195910181117", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "440801195910181117"}]}
+{"id": "pos-id_card-07", "text": "【1027】注册证件 440401197708028634", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "440401197708028634"}]}
+{"id": "pos-id_card-08", "text": "【1028】身份证号 44040119980901699X", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "44040119980901699X"}]}
+{"id": "pos-id_card-09", "text": "【1029】证件号码：440801198505214433", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "440801198505214433"}]}
+{"id": "pos-id_card-10", "text": "【1030】实名信息 110101199111199883", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "110101199111199883"}]}
+{"id": "pos-id_card-11", "text": "【1031】注册证件 440301196106134843", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "440301196106134843"}]}
+{"id": "pos-id_card-12", "text": "【1032】身份证号 110101196705134944", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "110101196705134944"}]}
+{"id": "pos-id_card-13", "text": "【1033】证件号码：440401196502238818", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "440401196502238818"}]}
+{"id": "pos-id_card-14", "text": "【1034】实名信息 440801199710151376", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "440801199710151376"}]}
+{"id": "pos-id_card-15", "text": "【1035】注册证件 11010119651202137X", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "11010119651202137X"}]}
+{"id": "pos-id_card-16", "text": "【1036】身份证号 440601197308289633", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "440601197308289633"}]}
+{"id": "pos-id_card-17", "text": "【1037】证件号码：440401195204057184", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "440401195204057184"}]}
+{"id": "pos-id_card-18", "text": "【1038】实名信息 110101199301065843", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "110101199301065843"}]}
+{"id": "pos-id_card-19", "text": "【1039】注册证件 440801195902038636", "entities": [{"type": "id_card", "start": 11, "end": 29, "value": "440801195902038636"}]}
+{"id": "pos-bank_card-00", "text": "【1040】银行卡 6222833374856161654", "entities": [{"type": "bank_card", "start": 10, "end": 29, "value": "6222833374856161654"}]}
+{"id": "pos-bank_card-01", "text": "【1041】卡号：6222615420839692101", "entities": [{"type": "bank_card", "start": 9, "end": 28, "value": "6222615420839692101"}]}
+{"id": "pos-bank_card-02", "text": "【1042】结算账户 6222987589978809062", "entities": [{"type": "bank_card", "start": 11, "end": 30, "value": "6222987589978809062"}]}
+{"id": "pos-bank_card-03", "text": "【1043】退款至 6222448192583094221", "entities": [{"type": "bank_card", "start": 10, "end": 29, "value": "6222448192583094221"}]}
+{"id": "pos-bank_card-04", "text": "【1044】银行卡 6222901162397508781", "entities": [{"type": "bank_card", "start": 10, "end": 29, "value": "6222901162397508781"}]}
+{"id": "pos-bank_card-05", "text": "【1045】卡号：6222885346186781838", "entities": [{"type": "bank_card", "start": 9, "end": 28, "value": "6222885346186781838"}]}
+{"id": "pos-bank_card-06", "text": "【1046】结算账户 6222010914617621838", "entities": [{"type": "bank_card", "start": 11, "end": 30, "value": "6222010914617621838"}]}
+{"id": "pos-bank_card-07", "text": "【1047】退款至 6222991274751001617", "entities": [{"type": "bank_card", "start": 10, "end": 29, "value": "6222991274751001617"}]}
+{"id": "pos-bank_card-08", "text": "【1048】银行卡 6222171100295350909", "entities": [{"type": "bank_card", "start": 10, "end": 29, "value": "6222171100295350909"}]}
+{"id": "pos-bank_card-09", "text": "【1049】卡号：6222418742988073844", "entities": [{"type": "bank_card", "start": 9, "end": 28, "value": "6222418742988073844"}]}
+{"id": "pos-bank_card-10", "text": "【1050】结算账户 6222490456453940012", "entities": [{"type": "bank_card", "start": 11, "end": 30, "value": "6222490456453940012"}]}
+{"id": "pos-bank_card-11", "text": "【1051】退款至 6222735169706011367", "entities": [{"type": "bank_card", "start": 10, "end": 29, "value": "6222735169706011367"}]}
+{"id": "pos-bank_card-12", "text": "【1052】银行卡 6222246708979419534", "entities": [{"type": "bank_card", "start": 10, "end": 29, "value": "6222246708979419534"}]}
+{"id": "pos-bank_card-13", "text": "【1053】卡号：6222463590026514459", "entities": [{"type": "bank_card", "start": 9, "end": 28, "value": "6222463590026514459"}]}
+{"id": "pos-bank_card-14", "text": "【1054】结算账户 6222778635099087386", "entities": [{"type": "bank_card", "start": 11, "end": 30, "value": "6222778635099087386"}]}
+{"id": "pos-bank_card-15", "text": "【1055】退款至 6222786884032501158", "entities": [{"type": "bank_card", "start": 10, "end": 29, "value": "6222786884032501158"}]}
+{"id": "pos-bank_card-16", "text": "【1056】银行卡 6222814169204457108", "entities": [{"type": "bank_card", "start": 10, "end": 29, "value": "6222814169204457108"}]}
+{"id": "pos-bank_card-17", "text": "【1057】卡号：6222637176344305167", "entities": [{"type": "bank_card", "start": 9, "end": 28, "value": "6222637176344305167"}]}
+{"id": "pos-bank_card-18", "text": "【1058】结算账户 6222722100084679033", "entities": [{"type": "bank_card", "start": 11, "end": 30, "value": "6222722100084679033"}]}
+{"id": "pos-bank_card-19", "text": "【1059】退款至 6222948043468046379", "entities": [{"type": "bank_card", "start": 10, "end": 29, "value": "6222948043468046379"}]}
+{"id": "pos-email-00", "text": "【1060】邮箱 chenqi@corp.cn", "entities": [{"type": "email", "start": 9, "end": 23, "value": "chenqi@corp.cn"}]}
+{"id": "pos-email-01", "text": "【1061】联系邮箱：zhaoliu@example.com", "entities": [{"type": "email", "start": 11, "end": 30, "value": "zhaoliu@example.com"}]}
+{"id": "pos-email-02", "text": "【1062】发票发送至 wang_wu@corp.cn", "entities": [{"type": "email", "start": 12, "end": 27, "value": "wang_wu@corp.cn"}]}
+{"id": "pos-email-03", "text": "【1063】账号 wang_wu@corp.cn", "entities": [{"type": "email", "start": 9, "end": 24, "value": "wang_wu@corp.cn"}]}
+{"id": "pos-email-04", "text": "【1064】邮箱 wang_wu@mail.com", "entities": [{"type": "email", "start": 9, "end": 25, "value": "wang_wu@mail.com"}]}
+{"id": "pos-email-05", "text": "【1065】联系邮箱：zhang.san@corp.cn", "entities": [{"type": "email", "start": 11, "end": 28, "value": "zhang.san@corp.cn"}]}
+{"id": "pos-email-06", "text": "【1066】发票发送至 zhaoliu@mail.com", "entities": [{"type": "email", "start": 12, "end": 28, "value": "zhaoliu@mail.com"}]}
+{"id": "pos-email-07", "text": "【1067】账号 zhang.san@example.com", "entities": [{"type": "email", "start": 9, "end": 30, "value": "zhang.san@example.com"}]}
+{"id": "pos-email-08", "text": "【1068】邮箱 lisi@163.com", "entities": [{"type": "email", "start": 9, "end": 21, "value": "lisi@163.com"}]}
+{"id": "pos-email-09", "text": "【1069】联系邮箱：zhaoliu@example.com", "entities": [{"type": "email", "start": 11, "end": 30, "value": "zhaoliu@example.com"}]}
+{"id": "pos-email-10", "text": "【1070】发票发送至 lisi@example.com", "entities": [{"type": "email", "start": 12, "end": 28, "value": "lisi@example.com"}]}
+{"id": "pos-email-11", "text": "【1071】账号 lisi@example.com", "entities": [{"type": "email", "start": 9, "end": 25, "value": "lisi@example.com"}]}
+{"id": "pos-email-12", "text": "【1072】邮箱 zhang.san@mail.com", "entities": [{"type": "email", "start": 9, "end": 27, "value": "zhang.san@mail.com"}]}
+{"id": "pos-email-13", "text": "【1073】联系邮箱：zhang.san@163.com", "entities": [{"type": "email", "start": 11, "end": 28, "value": "zhang.san@163.com"}]}
+{"id": "pos-email-14", "text": "【1074】发票发送至 zhang.san@example.com", "entities": [{"type": "email", "start": 12, "end": 33, "value": "zhang.san@example.com"}]}
+{"id": "pos-email-15", "text": "【1075】账号 zhaoliu@test.cn", "entities": [{"type": "email", "start": 9, "end": 24, "value": "zhaoliu@test.cn"}]}
+{"id": "pos-email-16", "text": "【1076】邮箱 wang_wu@mail.com", "entities": [{"type": "email", "start": 9, "end": 25, "value": "wang_wu@mail.com"}]}
+{"id": "pos-email-17", "text": "【1077】联系邮箱：zhang.san@corp.cn", "entities": [{"type": "email", "start": 11, "end": 28, "value": "zhang.san@corp.cn"}]}
+{"id": "pos-email-18", "text": "【1078】发票发送至 lisi@test.cn", "entities": [{"type": "email", "start": 12, "end": 24, "value": "lisi@test.cn"}]}
+{"id": "pos-email-19", "text": "【1079】账号 chenqi@mail.com", "entities": [{"type": "email", "start": 9, "end": 24, "value": "chenqi@mail.com"}]}
+{"id": "pos-name-00", "text": "【1080】姓名：罗明", "entities": [{"type": "name", "start": 9, "end": 11, "value": "罗明"}]}
+{"id": "pos-name-01", "text": "【1081】收件人 赵静", "entities": [{"type": "name", "start": 10, "end": 12, "value": "赵静"}]}
+{"id": "pos-name-02", "text": "【1082】联系人：王娜", "entities": [{"type": "name", "start": 10, "end": 12, "value": "王娜"}]}
+{"id": "pos-name-03", "text": "【1083】骑手 郭文博 已到店", "entities": [{"type": "name", "start": 9, "end": 12, "value": "郭文博"}]}
+{"id": "pos-name-04", "text": "【1084】客户 马超 投诉", "entities": [{"type": "name", "start": 9, "end": 11, "value": "马超"}]}
+{"id": "pos-name-05", "text": "【1085】姓名：徐芳", "entities": [{"type": "name", "start": 9, "end": 11, "value": "徐芳"}]}
+{"id": "pos-name-06", "text": "【1086】收件人 黄杰", "entities": [{"type": "name", "start": 10, "end": 12, "value": "黄杰"}]}
+{"id": "pos-name-07", "text": "【1087】联系人：郭磊", "entities": [{"type": "name", "start": 10, "end": 12, "value": "郭磊"}]}
+{"id": "pos-name-08", "text": "【1088】骑手 杨勇 已到店", "entities": [{"type": "name", "start": 9, "end": 11, "value": "杨勇"}]}
+{"id": "pos-name-09", "text": "【1089】客户 杨静 投诉", "entities": [{"type": "name", "start": 9, "end": 11, "value": "杨静"}]}
+{"id": "pos-name-10", "text": "【1090】姓名：吴娜", "entities": [{"type": "name", "start": 9, "end": 11, "value": "吴娜"}]}
+{"id": "pos-name-11", "text": "【1091】收件人 郭勇", "entities": [{"type": "name", "start": 10, "end": 12, "value": "郭勇"}]}
+{"id": "pos-name-12", "text": "【1092】联系人：罗明", "entities": [{"type": "name", "start": 10, "end": 12, "value": "罗明"}]}
+{"id": "pos-name-13", "text": "【1093】骑手 赵娜 已到店", "entities": [{"type": "name", "start": 9, "end": 11, "value": "赵娜"}]}
+{"id": "pos-name-14", "text": "【1094】客户 赵秀英 投诉", "entities": [{"type": "name", "start": 9, "end": 12, "value": "赵秀英"}]}
+{"id": "pos-name-15", "text": "【1095】姓名：孙涛", "entities": [{"type": "name", "start": 9, "end": 11, "value": "孙涛"}]}
+{"id": "pos-name-16", "text": "【1096】收件人 杨文博", "entities": [{"type": "name", "start": 10, "end": 13, "value": "杨文博"}]}
+{"id": "pos-name-17", "text": "【1097】联系人：张磊", "entities": [{"type": "name", "start": 10, "end": 12, "value": "张磊"}]}
+{"id": "pos-name-18", "text": "【1098】骑手 张桂英 已到店", "entities": [{"type": "name", "start": 9, "end": 12, "value": "张桂英"}]}
+{"id": "pos-name-19", "text": "【1099】客户 杨静 投诉", "entities": [{"type": "name", "start": 9, "end": 11, "value": "杨静"}]}
+{"id": "pos-address-00", "text": "【1100】地址 湛江市赤坎区解放路152号11栋2364室", "entities": [{"type": "address", "start": 9, "end": 30, "value": "湛江市赤坎区解放路152号11栋2364室"}]}
+{"id": "pos-address-01", "text": "【1101】收货地址：佛山市麻章区海滨大道139号15栋1391室", "entities": [{"type": "address", "start": 11, "end": 33, "value": "佛山市麻章区海滨大道139号15栋1391室"}]}
+{"id": "pos-address-02", "text": "【1102】寄送至 深圳市麻章区海滨大道116号20栋1871室", "entities": [{"type": "address", "start": 10, "end": 32, "value": "深圳市麻章区海滨大道116号20栋1871室"}]}
+{"id": "pos-address-03", "text": "【1103】地址 佛山市霞山区中山路188号10栋107室", "entities": [{"type": "address", "start": 9, "end": 29, "value": "佛山市霞山区中山路188号10栋107室"}]}
+{"id": "pos-address-04", "text": "【1104】收货地址：佛山市赤坎区人民大道北13号20栋2069室", "entities": [{"type": "address", "start": 11, "end": 33, "value": "佛山市赤坎区人民大道北13号20栋2069室"}]}
+{"id": "pos-address-05", "text": "【1105】寄送至 珠海市霞山区人民大道北9号4栋1693室", "entities": [{"type": "address", "start": 10, "end": 30, "value": "珠海市霞山区人民大道北9号4栋1693室"}]}
+{"id": "pos-address-06", "text": "【1106】地址 佛山市南山区中山路176号19栋1934室", "entities": [{"type": "address", "start": 9, "end": 30, "value": "佛山市南山区中山路176号19栋1934室"}]}
+{"id": "pos-address-07", "text": "【1107】收货地址：珠海市天河区建设街73号5栋1675室", "entities": [{"type": "address", "start": 11, "end": 30, "value": "珠海市天河区建设街73号5栋1675室"}]}
+{"id": "pos-address-08", "text": "【1108】寄送至 珠海市赤坎区解放路83号3栋164室", "entities": [{"type": "address", "start": 10, "end": 28, "value": "珠海市赤坎区解放路83号3栋164室"}]}
+{"id": "pos-address-09", "text": "【1109】地址 湛江市赤坎区人民大道北150号8栋1950室", "entities": [{"type": "address", "start": 9, "end": 31, "value": "湛江市赤坎区人民大道北150号8栋1950室"}]}
+{"id": "pos-address-10", "text": "【1110】收货地址：深圳市南山区解放路66号18栋2251室", "entities": [{"type": "address", "start": 11, "end": 31, "value": "深圳市南山区解放路66号18栋2251室"}]}
+{"id": "pos-address-11", "text": "【1111】寄送至 深圳市天河区解放路143号13栋1670室", "entities": [{"type": "address", "start": 10, "end": 31, "value": "深圳市天河区解放路143号13栋1670室"}]}
+{"id": "pos-address-12", "text": "【1112】地址 珠海市天河区海滨大道94号2栋2431室", "entities": [{"type": "address", "start": 9, "end": 29, "value": "珠海市天河区海滨大道94号2栋2431室"}]}
+{"id": "pos-address-13", "text": "【1113】收货地址：佛山市南山区建设街27号2栋1706室", "entities": [{"type": "address", "start": 11, "end": 30, "value": "佛山市南山区建设街27号2栋1706室"}]}
+{"id": "pos-address-14", "text": "【1114】寄送至 湛江市霞山区解放路137号8栋2033室", "entities": [{"type": "address", "start": 10, "end": 30, "value": "湛江市霞山区解放路137号8栋2033室"}]}
+{"id": "pos-address-15", "text": "【1115】地址 湛江市霞山区海滨大道147号10栋443室", "entities": [{"type": "address", "start": 9, "end": 30, "value": "湛江市霞山区海滨大道147号10栋443室"}]}
+{"id": "pos-address-16", "text": "【1116】收货地址：佛山市南山区建设街64号19栋1333室", "entities": [{"type": "address", "start": 11, "end": 31, "value": "佛山市南山区建设街64号19栋1333室"}]}
+{"id": "pos-address-17", "text": "【1117】寄送至 佛山市天河区中山路45号9栋706室", "entities": [{"type": "address", "start": 10, "end": 28, "value": "佛山市天河区中山路45号9栋706室"}]}
+{"id": "pos-address-18", "text": "【1118】地址 珠海市天河区解放路100号11栋1092室", "entities": [{"type": "address", "start": 9, "end": 30, "value": "珠海市天河区解放路100号11栋1092室"}]}
+{"id": "pos-address-19", "text": "【1119】收货地址：佛山市麻章区建设街95号2栋2280室", "entities": [{"type": "address", "start": 11, "end": 30, "value": "佛山市麻章区建设街95号2栋2280室"}]}
+{"id": "pos-plate-00", "text": "【1120】车牌 粤SG30800", "entities": [{"type": "plate", "start": 9, "end": 17, "value": "粤SG30800"}]}
+{"id": "pos-plate-01", "text": "【1121】车辆 粤CC57103 已入库", "entities": [{"type": "plate", "start": 9, "end": 17, "value": "粤CC57103"}]}
+{"id": "pos-plate-02", "text": "【1122】配送车辆：粤CD18691", "entities": [{"type": "plate", "start": 11, "end": 19, "value": "粤CD18691"}]}
+{"id": "pos-plate-03", "text": "【1123】车牌 粤BD30667", "entities": [{"type": "plate", "start": 9, "end": 17, "value": "粤BD30667"}]}
+{"id": "pos-plate-04", "text": "【1124】车辆 粤SF68314 已入库", "entities": [{"type": "plate", "start": 9, "end": 17, "value": "粤SF68314"}]}
+{"id": "pos-plate-05", "text": "【1125】配送车辆：粤SF96407", "entities": [{"type": "plate", "start": 11, "end": 19, "value": "粤SF96407"}]}
+{"id": "pos-plate-06", "text": "【1126】车牌 粤GD37247", "entities": [{"type": "plate", "start": 9, "end": 17, "value": "粤GD37247"}]}
+{"id": "pos-plate-07", "text": "【1127】车辆 粤BD11940 已入库", "entities": [{"type": "plate", "start": 9, "end": 17, "value": "粤BD11940"}]}
+{"id": "pos-plate-08", "text": "【1128】配送车辆：粤SC79983", "entities": [{"type": "plate", "start": 11, "end": 19, "value": "粤SC79983"}]}
+{"id": "pos-plate-09", "text": "【1129】车牌 粤AB48909", "entities": [{"type": "plate", "start": 9, "end": 17, "value": "粤AB48909"}]}
+{"id": "pos-plate-10", "text": "【1130】车辆 粤BA76659 已入库", "entities": [{"type": "plate", "start": 9, "end": 17, "value": "粤BA76659"}]}
+{"id": "pos-plate-11", "text": "【1131】配送车辆：粤CC07345", "entities": [{"type": "plate", "start": 11, "end": 19, "value": "粤CC07345"}]}
+{"id": "pos-plate-12", "text": "【1132】车牌 粤BB43285", "entities": [{"type": "plate", "start": 9, "end": 17, "value": "粤BB43285"}]}
+{"id": "pos-plate-13", "text": "【1133】车辆 粤GE86352 已入库", "entities": [{"type": "plate", "start": 9, "end": 17, "value": "粤GE86352"}]}
+{"id": "pos-plate-14", "text": "【1134】配送车辆：粤AB92688", "entities": [{"type": "plate", "start": 11, "end": 19, "value": "粤AB92688"}]}
+{"id": "pos-plate-15", "text": "【1135】车牌 粤CG71195", "entities": [{"type": "plate", "start": 9, "end": 17, "value": "粤CG71195"}]}
+{"id": "pos-plate-16", "text": "【1136】车辆 粤GA24272 已入库", "entities": [{"type": "plate", "start": 9, "end": 17, "value": "粤GA24272"}]}
+{"id": "pos-plate-17", "text": "【1137】配送车辆：粤GD24283", "entities": [{"type": "plate", "start": 11, "end": 19, "value": "粤GD24283"}]}
+{"id": "pos-plate-18", "text": "【1138】车牌 粤SE96374", "entities": [{"type": "plate", "start": 9, "end": 17, "value": "粤SE96374"}]}
+{"id": "pos-plate-19", "text": "【1139】车辆 粤CE64710 已入库", "entities": [{"type": "plate", "start": 9, "end": 17, "value": "粤CE64710"}]}
+{"id": "pos-passport-00", "text": "【1140】护照号 S62947766", "entities": [{"type": "passport", "start": 10, "end": 19, "value": "S62947766"}]}
+{"id": "pos-passport-01", "text": "【1141】证件 E46645642", "entities": [{"type": "passport", "start": 9, "end": 18, "value": "E46645642"}]}
+{"id": "pos-passport-02", "text": "【1142】出境人员护照 S44931772", "entities": [{"type": "passport", "start": 13, "end": 22, "value": "S44931772"}]}
+{"id": "pos-passport-03", "text": "【1143】护照号 S72858467", "entities": [{"type": "passport", "start": 10, "end": 19, "value": "S72858467"}]}
+{"id": "pos-passport-04", "text": "【1144】证件 G65127210", "entities": [{"type": "passport", "start": 9, "end": 18, "value": "G65127210"}]}
+{"id": "pos-passport-05", "text": "【1145】出境人员护照 P71790449", "entities": [{"type": "passport", "start": 13, "end": 22, "value": "P71790449"}]}
+{"id": "pos-passport-06", "text": "【1146】护照号 D45252407", "entities": [{"type": "passport", "start": 10, "end": 19, "value": "D45252407"}]}
+{"id": "pos-passport-07", "text": "【1147】证件 D00978198", "entities": [{"type": "passport", "start": 9, "end": 18, "value": "D00978198"}]}
+{"id": "pos-passport-08", "text": "【1148】出境人员护照 P35622731", "entities": [{"type": "passport", "start": 13, "end": 22, "value": "P35622731"}]}
+{"id": "pos-passport-09", "text": "【1149】护照号 P68979078", "entities": [{"type": "passport", "start": 10, "end": 19, "value": "P68979078"}]}
+{"id": "pos-passport-10", "text": "【1150】证件 S28180236", "entities": [{"type": "passport", "start": 9, "end": 18, "value": "S28180236"}]}
+{"id": "pos-passport-11", "text": "【1151】出境人员护照 S18565835", "entities": [{"type": "passport", "start": 13, "end": 22, "value": "S18565835"}]}
+{"id": "pos-passport-12", "text": "【1152】护照号 G89160447", "entities": [{"type": "passport", "start": 10, "end": 19, "value": "G89160447"}]}
+{"id": "pos-passport-13", "text": "【1153】证件 P50726320", "entities": [{"type": "passport", "start": 9, "end": 18, "value": "P50726320"}]}
+{"id": "pos-passport-14", "text": "【1154】出境人员护照 S94628955", "entities": [{"type": "passport", "start": 13, "end": 22, "value": "S94628955"}]}
+{"id": "pos-passport-15", "text": "【1155】护照号 E28360260", "entities": [{"type": "passport", "start": 10, "end": 19, "value": "E28360260"}]}
+{"id": "pos-passport-16", "text": "【1156】证件 E56459078", "entities": [{"type": "passport", "start": 9, "end": 18, "value": "E56459078"}]}
+{"id": "pos-passport-17", "text": "【1157】出境人员护照 G06991385", "entities": [{"type": "passport", "start": 13, "end": 22, "value": "G06991385"}]}
+{"id": "pos-passport-18", "text": "【1158】护照号 D86376989", "entities": [{"type": "passport", "start": 10, "end": 19, "value": "D86376989"}]}
+{"id": "pos-passport-19", "text": "【1159】证件 S43331006", "entities": [{"type": "passport", "start": 9, "end": 18, "value": "S43331006"}]}
+{"id": "neg-000", "text": "【3000】订单号 72229412869 已发货", "entities": []}
+{"id": "neg-001", "text": "【3001】运单 77861712584 预计明日送达", "entities": []}
+{"id": "neg-002", "text": "【3002】金额 6158 元已结算", "entities": []}
+{"id": "neg-003", "text": "【3003】日期 2026-12-02 09:49 完成签收", "entities": []}
+{"id": "neg-004", "text": "【3004】邮编 524000", "entities": []}
+{"id": "neg-005", "text": "【3005】流水号 48244556269", "entities": []}
+{"id": "neg-006", "text": "【3006】批次 BATCH-2427225322 质检通过", "entities": []}
+{"id": "neg-007", "text": "【3007】优惠券满801减80", "entities": []}
+{"id": "neg-008", "text": "【3008】服务时长 1 分钟", "entities": []}
+{"id": "neg-009", "text": "【3009】评分 7.0 分", "entities": []}
+{"id": "neg-010", "text": "【3010】库存 5420 件", "entities": []}
+{"id": "neg-011", "text": "【3011】SKU 37756764842 缺货", "entities": []}
+{"id": "neg-012", "text": "【3012】会话ID sess_54578588861", "entities": []}
+{"id": "neg-013", "text": "【3013】任务编号 T53123474086 已关闭", "entities": []}
+{"id": "neg-014", "text": "【3014】退款比例 9%", "entities": []}
+{"id": "neg-015", "text": "【3015】折扣 3.2 折", "entities": []}
+{"id": "neg-016", "text": "【3016】温度 8℃ 正常", "entities": []}
+{"id": "neg-017", "text": "【3017】距离 98 公里", "entities": []}
+{"id": "neg-018", "text": "【3018】订单号 38211837485 已发货", "entities": []}
+{"id": "neg-019", "text": "【3019】运单 39899406919 预计明日送达", "entities": []}
+{"id": "neg-020", "text": "【3020】金额 5356 元已结算", "entities": []}
+{"id": "neg-021", "text": "【3021】日期 2026-12-09 09:20 完成签收", "entities": []}
+{"id": "neg-022", "text": "【3022】邮编 524000", "entities": []}
+{"id": "neg-023", "text": "【3023】流水号 32312596565", "entities": []}
+{"id": "neg-024", "text": "【3024】批次 BATCH-2261937145 质检通过", "entities": []}
+{"id": "neg-025", "text": "【3025】优惠券满2521减252", "entities": []}
+{"id": "neg-026", "text": "【3026】服务时长 38 分钟", "entities": []}
+{"id": "neg-027", "text": "【3027】评分 8.3 分", "entities": []}
+{"id": "neg-028", "text": "【3028】库存 2652 件", "entities": []}
+{"id": "neg-029", "text": "【3029】SKU 95909305855 缺货", "entities": []}
+{"id": "neg-030", "text": "【3030】会话ID sess_66146591454", "entities": []}
+{"id": "neg-031", "text": "【3031】任务编号 T72088847072 已关闭", "entities": []}
+{"id": "neg-032", "text": "【3032】退款比例 5%", "entities": []}
+{"id": "neg-033", "text": "【3033】折扣 3.7 折", "entities": []}
+{"id": "neg-034", "text": "【3034】温度 -4℃ 正常", "entities": []}
+{"id": "neg-035", "text": "【3035】距离 94 公里", "entities": []}
+{"id": "neg-036", "text": "【3036】订单号 81486459616 已发货", "entities": []}
+{"id": "neg-037", "text": "【3037】运单 16362003203 预计明日送达", "entities": []}
+{"id": "neg-038", "text": "【3038】金额 5023 元已结算", "entities": []}
+{"id": "neg-039", "text": "【3039】日期 2026-12-24 09:14 完成签收", "entities": []}
+{"id": "neg-040", "text": "【3040】邮编 524000", "entities": []}
+{"id": "neg-041", "text": "【3041】流水号 33554987207", "entities": []}
+{"id": "neg-042", "text": "【3042】批次 BATCH-66819324300 质检通过", "entities": []}
+{"id": "neg-043", "text": "【3043】优惠券满6443减644", "entities": []}
+{"id": "neg-044", "text": "【3044】服务时长 59 分钟", "entities": []}
+{"id": "neg-045", "text": "【3045】评分 3.4 分", "entities": []}
+{"id": "neg-046", "text": "【3046】库存 8290 件", "entities": []}
+{"id": "neg-047", "text": "【3047】SKU 80620457227 缺货", "entities": []}
+{"id": "neg-048", "text": "【3048】会话ID sess_22876845461", "entities": []}
+{"id": "neg-049", "text": "【3049】任务编号 T67895662311 已关闭", "entities": []}
+{"id": "neg-050", "text": "【3050】退款比例 7%", "entities": []}
+{"id": "neg-051", "text": "【3051】折扣 3.5 折", "entities": []}
+{"id": "neg-052", "text": "【3052】温度 3℃ 正常", "entities": []}
+{"id": "neg-053", "text": "【3053】距离 85 公里", "entities": []}
+{"id": "neg-054", "text": "【3054】订单号 41145208397 已发货", "entities": []}
+{"id": "neg-055", "text": "【3055】运单 38169693522 预计明日送达", "entities": []}
+{"id": "neg-056", "text": "【3056】金额 4684 元已结算", "entities": []}
+{"id": "neg-057", "text": "【3057】日期 2026-12-05 09:15 完成签收", "entities": []}
+{"id": "neg-058", "text": "【3058】邮编 524000", "entities": []}
+{"id": "neg-059", "text": "【3059】流水号 70869961370", "entities": []}
+{"id": "neg-060", "text": "【3060】批次 BATCH-573863898 质检通过", "entities": []}
+{"id": "neg-061", "text": "【3061】优惠券满8578减857", "entities": []}
+{"id": "neg-062", "text": "【3062】服务时长 10 分钟", "entities": []}
+{"id": "neg-063", "text": "【3063】评分 2.4 分", "entities": []}
+{"id": "neg-064", "text": "【3064】库存 591 件", "entities": []}
+{"id": "neg-065", "text": "【3065】SKU 50839393867 缺货", "entities": []}
+{"id": "neg-066", "text": "【3066】会话ID sess_76996941282", "entities": []}
+{"id": "neg-067", "text": "【3067】任务编号 T84245783746 已关闭", "entities": []}
+{"id": "neg-068", "text": "【3068】退款比例 9%", "entities": []}
+{"id": "neg-069", "text": "【3069】折扣 5.5 折", "entities": []}
+{"id": "neg-070", "text": "【3070】温度 -1℃ 正常", "entities": []}
+{"id": "neg-071", "text": "【3071】距离 30 公里", "entities": []}
+{"id": "neg-072", "text": "【3072】订单号 25767826594 已发货", "entities": []}
+{"id": "neg-073", "text": "【3073】运单 79367443482 预计明日送达", "entities": []}
+{"id": "neg-074", "text": "【3074】金额 3234 元已结算", "entities": []}
+{"id": "neg-075", "text": "【3075】日期 2026-12-06 09:33 完成签收", "entities": []}
+{"id": "neg-076", "text": "【3076】邮编 524000", "entities": []}
+{"id": "neg-077", "text": "【3077】流水号 53216195498", "entities": []}
+{"id": "neg-078", "text": "【3078】批次 BATCH-20563635204 质检通过", "entities": []}
+{"id": "neg-079", "text": "【3079】优惠券满1532减153", "entities": []}
