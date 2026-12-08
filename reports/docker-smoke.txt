@@ -1,0 +1,71 @@
+# Docker 端到端验证记录
+
+- 环境：本机 Docker 29.1.3 / Compose 2.40.3，镜像 postgres:16 + python:3.12-slim
+- 时间：2026-12-08
+- 命令：`docker compose up -d --build` → `bash scripts/smoke.sh`
+
+## 1. 容器状态
+
+```
+1804-vault-db-1    Up (healthy)
+1804-vault-api-1   Up (healthy)
+```
+
+`GET /healthz` → `{"status":"ok","time":"2026-12-08T08:59:57.718920"}`
+
+## 2. 冒烟结果（12 项断言）
+
+```
+== 0) healthz ==
+  PASS  healthz
+== 1) 加密入库 ==
+  PASS  tokenize
+  token_id=1
+== 2) 库中无明文（直查 PostgreSQL） ==
+  PASS  vault_tokens.ciphertext 无明文
+  PASS  密文非空（80 字符）
+== 3) 同城可解 / 跨城被拒 / 无权限被拒 ==
+  PASS  ops-zj 解密
+  PASS  ops-gz 跨城 422
+  PASS  partner 403
+== 4) 脱敏 ==
+  PASS  手机掩码
+  PASS  姓名掩码
+  PASS  身份证掩码
+== 5) 审计链校验 ==
+  PASS  链完整
+== 6) 密钥轮换后旧密文仍可解 ==
+  PASS  轮换到 v2
+  PASS  v1 密文仍可解
+== 7) 保留期清理（未到期不动） ==
+  PASS  清理 0 条
+
+ALL SMOKE CHECKS PASSED
+```
+
+## 3. 篡改定位（在真实 PostgreSQL 上改库验证）
+
+```bash
+# 原值
+$ docker compose exec -T db psql -U vault -d vault -tAc "select detail from audit_log where seq=2"
+{"city":"湛江","key_version":1}
+
+# 篡改
+$ docker compose exec -T db psql -U vault -d vault -c "update audit_log set detail='{\"tampered\":true}' where seq=2"
+
+$ curl -s -H 'X-Subject: auditor-1' localhost:1804/v1/audit/verify
+{"ok":false,"first_bad_seq":2,"checked":1,"reason":"row_hash mismatch"}
+
+# 恢复原值
+$ curl -s -H 'X-Subject: auditor-1' localhost:1804/v1/audit/verify
+{"ok":true,"first_bad_seq":null,"checked":6,"reason":null}
+```
+
+结论：哈希链能精确指认被改动的行（seq=2），恢复后链自愈为完整。
+
+## 4. 单元测试
+
+```
+$ python3 -m pytest -q
+45 passed in 1.18s
+```
